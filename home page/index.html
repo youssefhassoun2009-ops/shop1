@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="ar">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>BrightShop الرئيسية</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+</head>
+<body>
+<div id="pageLoader" style="display: none;">
+  <div class="loader-wrapper">
+    <div class="loader-ring"></div>
+    <img src="../store_logo-removebg-preview (1).png" alt="Logo" class="loader-logo" />
+  </div>
+</div>
+<header>
+  <div class="header-content">
+    <div class="logo">
+      <img src="../store_logo-removebg-preview (1).png" alt="BrightShop Logo" />
+    </div>
+
+    <div class="search-bar">
+      <i class="fas fa-search"></i>
+      <input type="text" placeholder="بحث..." />
+    </div>
+
+    <div class="purchase-progress-container">
+      <span>مشترياتك:</span>
+      <div class="progress-bar">
+        <div class="progress-fill" id="purchaseProgress"></div>
+      </div>
+      <span id="purchaseAmount">0$</span>
+    </div>
+
+    <div class="menu-toggle" onclick="toggleMenu()">
+      <i id="menuIcon" class="fas fa-bars"></i>
+    </div>
+  </div>
+</header>
+
+<div id="sideMenu">
+  <div class="menu-close" onclick="toggleMenu()">
+    <i class="fas fa-times"></i>
+  </div>
+
+  <div class="menu-header">
+    <h3 id="usernameDisplay">مرحبا</h3>
+    <p>ID:2121230</p>
+    <span class="vip-badge">VIP RETAILER</span>
+  </div>
+
+  <div class="balance-box">
+    <span>الرصيد: <strong id="balanceAmount">S.P 200</strong></span>
+  </div>
+
+  <ul class="menu-links">
+    <li><a href="#" class="active-link"><span class="link-text">الرئيسية</span><span class="icon"><i class="fas fa-home"></i></span></a></li>
+    <li><a href="../add balance section/addbala.html"><span class="link-text">إضافة رصيد</span><span class="icon"><i class="fas fa-plus-circle"></i></span></a></li>
+    <li><a href="../payments/pay.html"><span class="link-text">دفعاتي</span><span class="icon"><i class="fas fa-credit-card"></i></span></a></li>
+    <li><a href="../wallet/wallet.html"><span class="link-text">محفظتي</span><span class="icon"><i class="fas fa-wallet"></i></span></a></li>
+    <li><a href="../orders/index.html"><span class="link-text">طلباتي</span><span class="icon"><i class="fas fa-list"></i></span></a></li>
+    <li><a href="../wakeels/wakeel.html"><span class="link-text">وكلاؤنا</span><span class="icon"><i class="fas fa-users"></i></span></a></li>
+    <li><a href="#"><span class="link-text">الحماية</span><span class="icon"><i class="fas fa-shield-alt"></i></span></a></li>
+    <li><a href="#"><span class="link-text">من نحن</span><span class="icon"><i class="fas fa-info-circle"></i></span></a></li>
+  </ul>
+</div>
+
+<main>
+  <div class="headline">مرحبًا بك في BrightShop – أفضل العروض هنا!</div>
+  <img src="../main_ph-removebg-preview.png" alt="Shopping Bag" class="shopping-bag"/>
+  <div id="user-balance-main">رصيدك الحالي: S.P 801.866</div>
+
+  <div class="products">
+    <div class="product">
+      <img src="../اثشيحاخىث.jpeg" alt="Product" />
+      <h4>Headphone</h4>
+      <p>منتج رائع يمكنك شراؤه الآن</p>
+      <p class="price">$35</p>
+      <button class="buy-btn">شراء</button>
+    </div>
+    <div class="product">
+      <img src="../اثشيحاخىث.jpeg" alt="Product" />
+      <h4>Headphone</h4>
+      <p>منتج رائع يمكنك شراؤه الآن</p>
+      <p class="price">$70</p>
+      <button class="buy-btn">شراء</button>
+    </div>
+
+    <div class="product">
+      <img src="../اثشيحاخىث.jpeg" alt="Product" />
+      <h4>Headphone</h4>
+      <p>منتج رائع يمكنك شراؤه الآن</p>
+      <p class="price">$70</p>
+      <button class="buy-btn">شراء</button>
+    </div>
+
+    <div class="product">
+      <img src="../اثشيحاخىث.jpeg" alt="Product" />
+      <h4>Headphone</h4>
+      <p>منتج رائع يمكنك شراؤه الآن</p>
+      <p class="price">$70</p>
+      <button class="buy-btn">شراء</button>
+    </div>
+
+    <div class="product">
+      <img src="../اثشيحاخىث.jpeg" alt="Product" />
+      <h4>Headphone</h4>
+      <p>منتج رائع يمكنك شراؤه الآن</p>
+      <p class="price">$70</p>
+      <button class="buy-btn">شراء</button>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="footer-nav">
+    <a href="#" class="active"><span class="icon"><i class="fas fa-home"></i></span> Home</a>
+    <a href="../wallet/wallet.html"><span class="icon"><i class="fas fa-wallet"></i></span> Wallet</a>
+    <a href="../payments/pay.html"><span class="icon"><i class="fas fa-shopping-cart"></i></span> Payments</a>
+    <a href="../orders/index.html"><span class="icon"><i class="fas fa-list"></i></span> Orders</a>
+    <a href="../add balance section/addbala.html"><span class="icon"><i class="fas fa-plus-circle"></i></span> + Balance</a>
+  </div>
+</footer>
+
+<div id="buyModal">
+  <div class="modal-content">
+    <h3>أدخل رقم التواصل</h3>
+    <input type="text" placeholder="رقمك..." id="contactInput" />
+    <div class="modal-buttons">
+      <button onclick="sendContact()">إرسال</button>
+      <button onclick="closeModal()">إلغاء</button>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
